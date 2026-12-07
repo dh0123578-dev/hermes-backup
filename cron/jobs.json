@@ -51,15 +51,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 220
+        "completed": 221
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-29T07:30:24.721796+08:00",
-      "next_run_at": "2026-12-07T08:00:00+08:00",
-      "last_run_at": "2026-12-06T08:01:31.545471+08:00",
+      "next_run_at": "2026-12-08T08:00:00+08:00",
+      "last_run_at": "2026-12-07T08:01:18.117851+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -110,5 +110,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-07T07:56:04.085122+08:00"
+  "updated_at": "2026-12-07T08:01:18.128493+08:00"
 }
