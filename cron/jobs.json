@@ -18,15 +18,15 @@
       "schedule_display": "every 120m",
       "repeat": {
         "times": null,
-        "completed": 2830
+        "completed": 2831
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-28T14:56:16.245699+08:00",
-      "next_run_at": "2026-12-10T08:19:11.657972+08:00",
-      "last_run_at": "2026-12-10T06:19:11.657972+08:00",
+      "next_run_at": "2026-12-10T10:20:02.188052+08:00",
+      "last_run_at": "2026-12-10T08:20:02.188052+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,15 +51,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 223
+        "completed": 224
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-29T07:30:24.721796+08:00",
-      "next_run_at": "2026-12-10T08:00:00+08:00",
-      "last_run_at": "2026-12-09T08:01:53.133532+08:00",
+      "next_run_at": "2026-12-11T08:00:00+08:00",
+      "last_run_at": "2026-12-10T08:01:47.029487+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -110,5 +110,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-10T06:19:11.668378+08:00"
+  "updated_at": "2026-12-10T08:20:02.203644+08:00"
 }
